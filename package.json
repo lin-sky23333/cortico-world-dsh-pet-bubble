@@ -1,0 +1,77 @@
+{
+  "name": "cortico-world-dsh-pet-bubble",
+  "version": "0.1.1",
+  "description": "Coopanion 扩展：接收 DSH 的任务动态，让桌宠用气泡播报进度、文件操作和完成消息。",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "webui",
+    "icon.svg",
+    "ENV_PROMPT.md",
+    "describe.json",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": [
+    "cortico-world",
+    "cortico",
+    "coopanion",
+    "desktop-pet",
+    "pet-bubble",
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "notifications",
+    "apps"
+  ],
+  "author": "lin-sky23333",
+  "license": "MIT",
+  "homepage": "https://github.com/lin-sky23333/cortico-world-dsh-pet-bubble#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lin-sky23333/cortico-world-dsh-pet-bubble.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lin-sky23333/cortico-world-dsh-pet-bubble/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "cortico": {
+    "kind": "world",
+    "api": 6,
+    "displayName": "DSH 桌宠气泡",
+    "description": "把 DSH 正在查看、写入、执行和完成的任务动态送进 Coopanion，让桌宠用气泡自然播报。",
+    "icon": "icon.svg",
+    "webUiClient": "webui/client.js",
+    "webUiStyle": "webui/style.css",
+    "describe": "describe.json",
+    "tags": [
+      "apps",
+      "external-setup"
+    ],
+    "locales": {
+      "zh": {
+        "displayName": "DSH 桌宠气泡",
+        "description": "把 DSH 正在查看、写入、执行和完成的任务动态送进 Coopanion，让桌宠用气泡自然播报。需要同时安装 DSH 插件 dsh-pet-bubble。"
+      },
+      "en": {
+        "displayName": "DSH Pet Bubbles",
+        "description": "Carries DSH task activity into Coopanion so your desktop pet can narrate progress, file operations, and turn completion in speech bubbles. Requires the dsh-pet-bubble DSH plugin."
+      }
+    }
+  }
+}
